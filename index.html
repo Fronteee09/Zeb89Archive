@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zeb89 Archive</title>
+<title>Zeb89 Archive - Traslocato</title>
 <link rel="icon" href="logo.png">
 <style>
   * { box-sizing: border-box; }
@@ -13,150 +13,85 @@
     min-height: 100vh;
     font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
     color: #dbeafe;
-    line-height: 1.6;
+    line-height: 1.65;
     overflow-x: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
     background:
       radial-gradient(circle at 15% 8%, rgba(80,170,255,.35), transparent 38%),
       radial-gradient(circle at 90% 35%, rgba(40,120,220,.35), transparent 42%),
       linear-gradient(160deg, #0a1f3d 0%, #07152b 50%, #030a16 100%);
     background-attachment: fixed;
   }
-  
-  .wrap { 
-    width: 100%; 
-    max-width: 1000px; 
-    margin: 0 auto; 
-    padding: 18px; 
-  }
-  
-  .layout-grid {
-    display: grid;
-    grid-template-columns: 260px 1fr;
-    gap: 18px;
-    align-items: start;
-  }
 
-  @media (max-width: 768px) {
-    .layout-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  .glass {
-    background: linear-gradient(180deg, rgba(120,190,255,.22), rgba(20,50,95,.35));
+  .notice-card {
+    width: 100%;
+    max-width: 620px;
+    text-align: center;
+    background: linear-gradient(180deg, rgba(120,190,255,.22), rgba(20,50,95,.38));
     border: 1px solid rgba(140,200,255,.45);
-    border-radius: 16px;
-    box-shadow: 0 8px 28px rgba(0,0,0,.6), inset 0 1px 0 rgba(200,230,255,.5);
+    border-radius: 18px;
+    box-shadow: 0 10px 32px rgba(0,0,0,.65), inset 0 1px 0 rgba(200,230,255,.5);
     -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
-    padding: 20px;
-    margin-bottom: 18px;
+    padding: 36px 26px;
   }
 
-  header.glass { text-align: center; padding: 30px 20px; }
-
   .logo {
-    width: 90px;
-    height: 90px;
+    width: 86px;
+    height: 86px;
     object-fit: cover;
     border-radius: 50%;
     border: 2px solid rgba(140,200,255,.7);
     box-shadow: 0 0 18px rgba(80,170,255,.7);
-    margin-bottom: 10px;
+    margin-bottom: 14px;
   }
 
   h1 {
-    margin: 0 0 6px;
-    font-size: clamp(1.8rem, 5vw, 2.6rem);
-    line-height: 1.1;
+    margin: 0 0 14px;
+    font-size: clamp(1.6rem, 4.5vw, 2.2rem);
+    line-height: 1.2;
     color: #fff;
     text-shadow: 0 0 14px rgba(90,180,255,.9), 0 2px 4px rgba(0,0,0,.8);
   }
-  header p { margin: 0 0 16px; color: #bcd9f7; font-size: 1rem; }
 
-  /* Stile per il bottone del sito ufficiale */
+  p {
+    margin: 0 0 12px;
+    color: #dbeafe;
+    font-size: 1rem;
+  }
+
   .btn-official {
     display: inline-block;
-    padding: 8px 16px;
-    background: rgba(80, 170, 255, 0.2);
-    border: 1px solid rgba(140, 200, 255, 0.6);
-    border-radius: 20px;
+    margin-top: 12px;
+    padding: 11px 22px;
+    background: linear-gradient(180deg, #5cc0ff 0%, #1f7fd8 50%, #0d56ad 51%, #2a96e8 100%);
+    border: 1px solid #8ad0ff;
+    border-radius: 999px;
     color: #ffffff;
-    font-size: 0.9rem;
-    font-weight: 600;
+    font-size: 0.95rem;
+    font-weight: 700;
     text-decoration: none;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-    transition: all 0.2s ease-in-out;
+    box-shadow: 0 0 16px rgba(80,170,255,.65), inset 0 1px 0 rgba(255,255,255,.7);
+    transition: all 0.2s ease;
   }
   .btn-official:hover {
-    background: rgba(80, 170, 255, 0.4);
-    border-color: rgba(200, 230, 255, 0.9);
-    box-shadow: 0 0 12px rgba(80, 170, 255, 0.6);
+    filter: brightness(1.1);
     transform: translateY(-1px);
   }
-
-  h2 { margin: 0 0 10px; font-size: 1.35rem; color: #fff; text-shadow: 0 0 8px rgba(90,180,255,.6); }
-  p { margin: 0 0 10px; }
-
-  ul { margin: 0; padding-left: 1.2em; }
-  li { margin-bottom: 6px; }
-
-  footer { text-align: center; color: #8fb4dc; font-size: .9rem; padding: 10px 0 40px; grid-column: 1 / -1; }
 </style>
 </head>
 <body>
-<div class="wrap">
 
-  <header class="glass">
+  <main class="notice-card">
     <img class="logo" src="logo.png" alt="Logo Zeb89 Fanpage">
-    <h1>Zeb89 Archive</h1>
-    <p>L'enciclopedia e archivio storico definitivo su Zeb89 creato interamente dalla Zeb89Fanpage.</p>
-    <!-- Pulsante Sito Ufficiale -->
-    <a href="https://fronteee09.github.io/Zeb89Fanpage/" target="_blank" class="btn-official">🌐 Visita il Sito Ufficiale</a>
-  </header>
-
-  <div class="layout-grid">
-    
-    <aside id="sidebar-container">
-      <div class="glass" style="font-size: 0.9rem; color: #8fb4dc;">Caricamento indice...</div>
-    </aside>
-
-    <main>
-      <section class="glass">
-        <h2>Benvenuto nell'Archivio</h2>
-        <p>Questo è il database ufficiale della community di Reddit. Qui trovi tutte le informazioni catalogate sulle vecchie serie, le perle, i giochi completati e le frasi storiche.</p>
-        <p>Usa il menu laterale o l'archivio generale con ricerca in tempo reale per navigare tra le varie voci dell'enciclopedia.</p>
-      </section>
-
-      <section class="glass">
-        <h2>Ultime voci aggiunte</h2>
-        <ul>
-          <li><a href="archivio.html" style="color: #6cc0ff; text-decoration: none;">Archivio Generale con ricerca in tempo reale</a></li>
-          <li><a href="thebutcherz.html" style="color: #6cc0ff; text-decoration: none;">ThebutcherZ (Clan Serious Sam)</a></li>
-        </ul>
-      </section>
-    </main>
-
-  </div>
-
-  <footer>Zeb89 Archive · Progetto non ufficiale gestito dalla community di Reddit</footer>
-
-</div>
-
-<script>
-  fetch('sidebar.html')
-    .then(response => {
-      if (!response.ok) throw new Error("Errore nel caricamento della sidebar");
-      return response.text();
-    })
-    .then(data => {
-      document.getElementById('sidebar-container').innerHTML = data;
-    })
-    .catch(error => {
-      console.error(error);
-      document.getElementById('sidebar-container').innerHTML = '<div class="glass">Errore menu</div>';
-    });
-</script>
+    <h1>Ops! Abbiamo finito i traslochi!</h1>
+    <p>Non è successo nulla alla fanpage e al nostro archivio. Tutti i dati sono al sicuro. Abbiamo solo spostato tutto sulla app web/PWA.</p>
+    <p>Questo sito NON è più disponibile e rimarrà inattivo per diversi mesi prima della chiusura definitiva. Grazie a chi c'è stato!</p>
+    <a href="https://fronteee09.github.io/Zeb89Fanpage/" class="btn-official">🌐 Vai al Sito Completo</a>
+  </main>
 
 </body>
 </html>
